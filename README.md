@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <table width="100%">
@@ -218,10 +217,18 @@ I am a second-year Diploma student in Artificial Intelligence and Machine Learni
 </picture>
 </p>
 
+### 📈 GitHub Performance & Languages
+
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=omsaibhalekar2808&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omsaibhalekar2808&layout=compact&theme=tokyonight&hide_border=true" width="40%" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=omsaibhalekar2808&theme=tokyonight" width="48%" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=omsaibhalekar2808&theme=tokyonight" width="48%" alt="Top Languages"/>
 </p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=omsaibhalekar2808&theme=tokyonight" width="98%" alt="GitHub Profile Details"/>
+</p>
+
+### 🔥 GitHub Streak
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=omsaibhalekar2808&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
@@ -270,7 +277,7 @@ I am a second-year Diploma student in Artificial Intelligence and Machine Learni
 
 <p><i>Turning curiosity into code and ideas into intelligent solutions.</i></p>
 
-<p><sub>Designed with Markdown, HTML and GitSkins</sub></p>
+<p><sub>Designed with Markdown, HTML and <a href="https://www.gitskins.com/github-profile-readme-generator">GitSkins</a></sub></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00BFFF&height=120&section=footer" width="100%"/>
 
