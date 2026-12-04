@@ -6,7 +6,7 @@
 
 <p><sub>AI & ML STUDENT · DEVELOPER PORTFOLIO</sub></p>
 
-<h1>👋 Omsai Bhalekar</h1>
+<h1>Omsai Bhalekar</h1>
 
 <h3>Aspiring AI & ML Engineer</h3>
 
