@@ -1,83 +1,110 @@
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Omsai Bhalekar</h1>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · omsaibhalekar2808</sub></p>
+<h1>Omsai Bhalekar</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>2nd-Year Diploma Student in AI &amp; ML | Python Developer in Training | Exploring AI, Machine Learning &amp; Automation | Learning by Building</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in India</sub></p>
+<p><a href="https://github.com/omsaibhalekar2808">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/241117980?u=058524ba7f35abb64c13422a4ca402c9d1f52ad0&amp;v=4" width="180" alt="Omsai Bhalekar GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-<h3 align="center">
-Aspiring AI & ML Engineer | Python & Web Development Enthusiast
-</h3>
+<h2>What teams can evaluate quickly</h2>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=AI+%26+ML+Diploma+Student;Python+Developer+in+Training;HTML+%26+CSS+Developer;Exploring+Intelligent+Automation;Learning+by+Building" />
-</p>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>2 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>9 contributions · 2 active days</p></td>
+</tr>
+</table>
 
----
+<p><sub>2nd-Year Diploma Student in AI &amp; ML | Python Developer in Training | Exploring AI, Machine Learning &amp; Automation | Learning by Building</sub></p>
 
-## 👨‍💻 About Me
+<h2>Proof at a glance</h2>
 
-- 🎓 Second-Year Diploma Student in AI & ML
-- 🐍 Learning and building projects with Python
-- 🌐 Skilled in HTML and CSS
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- ⚡ Interested in intelligent automation
-- 🚀 Passionate about learning new technologies
-- 🎯 Goal: Become an AI & ML Engineer
-
----
-
-## 🛠️ Languages & Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,html,css,flask,git,github,vscode" />
-</p>
-
-### 🧠 Areas of Interest
-
-![AI](https://img.shields.io/badge/Artificial_Intelligence-00BFFF?style=for-the-badge)
-![ML](https://img.shields.io/badge/Machine_Learning-8A2BE2?style=for-the-badge)
-![Automation](https://img.shields.io/badge/Automation-FF9800?style=for-the-badge)
-![Web](https://img.shields.io/badge/Web_Development-00C853?style=for-the-badge)
-
----
-
-## 🚀 My Projects
-
-| Project | Description |
-|---------|-------------|
-| 🧮 [Scientific Calculator](https://github.com/omsaibhalekar2808/Scientific-Calculator) | Scientific calculator using Python, Flask, HTML and CSS |
-| 📄 [PDF Toolkit](https://github.com/omsaibhalekar2808/PDF-Toolkit) | PDF management and document conversion tools using Python and Flask |
-
----
-
-## 📚 Currently Exploring
-
-- Artificial Intelligence
-- Machine Learning
-- Python Automation
-- Voice Assistants
-- Web Development
-- Intelligent Applications
-
----
-
-## 📊 GitHub Statistics
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>9</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=omsaibhalekar2808&show_icons=true&theme=tokyonight&hide_border=true" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=omsaibhalekar2808"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=omsaibhalekar2808&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F241117980%3Fu%3D058524ba7f35abb64c13422a4ca402c9d1f52ad0%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=omsaibhalekar2808&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F241117980%3Fu%3D058524ba7f35abb64c13422a4ca402c9d1f52ad0%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Omsai Bhalekar GitHub proof metrics" />
+</picture></a>
 </p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=omsaibhalekar2808&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F241117980%3Fu%3D058524ba7f35abb64c13422a4ca402c9d1f52ad0%26v%3D4&repos=omsaibhalekar2808%2FPDF-Toolkit%2Comsaibhalekar2808%2FScientific-Calculator&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=omsaibhalekar2808&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F241117980%3Fu%3D058524ba7f35abb64c13422a4ca402c9d1f52ad0%26v%3D4&repos=omsaibhalekar2808%2FPDF-Toolkit%2Comsaibhalekar2808%2FScientific-Calculator&v=recruiter-projects-1&mode=dark" width="100%" alt="Omsai Bhalekar selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/omsaibhalekar2808/PDF-Toolkit">PDF-Toolkit</a></h3>
+<p>A Python-based PDF Toolkit built with Flask to convert and manage PDF files through a simple web interface. Includes multiple PDF utilities and docume</p>
+<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/omsaibhalekar2808/PDF-Toolkit">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/omsaibhalekar2808/Scientific-Calculator">Scientific-Calculator</a></h3><p>Scientific calculator web application built with Python Flask, HTML and CSS.</p><p><sub>HTML · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omsaibhalekar2808&layout=compact&theme=tokyonight&hide_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=omsaibhalekar2808&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F241117980%3Fu%3D058524ba7f35abb64c13422a4ca402c9d1f52ad0%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=omsaibhalekar2808&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F241117980%3Fu%3D058524ba7f35abb64c13422a4ca402c9d1f52ad0%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Omsai Bhalekar technology stack" />
+</picture>
 </p>
+
+<table width="100%">
+<tr>
+<td width="50%" align="center"><strong>Python</strong><br /><sub>52% of public code</sub></td>
+<td width="50%" align="center"><strong>HTML</strong><br /><sub>48% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=omsaibhalekar2808&theme=tokyonight&hide_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=omsaibhalekar2808&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F241117980%3Fu%3D058524ba7f35abb64c13422a4ca402c9d1f52ad0%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=omsaibhalekar2808&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F241117980%3Fu%3D058524ba7f35abb64c13422a4ca402c9d1f52ad0%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Omsai Bhalekar contribution activity" />
+</picture>
 </p>
 
----
+<hr />
 
-<h3 align="center">
-💡 Learn • Code • Build • Innovate
-</h3>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/omsaibhalekar2808">GitHub</a></td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=omsaibhalekar2808&color=blue&style=for-the-badge&label=PROFILE+VIEWS" />
-</p>
+<p align="center"><sub>Omsai Bhalekar · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=omsaibhalekar2808">GitSkins</a></sub></p>
